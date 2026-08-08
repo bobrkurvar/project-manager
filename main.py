@@ -44,7 +44,7 @@ def bootstrap_project(project_root: Path) -> None:
         templates_dir / "core_init.py": project_root / "core" / "__init__.py",
         templates_dir / ".env": project_root / ".env",
         templates_dir / "gitignore": project_root / ".gitignore",
-        templates_dir / "web.py": project_root / "web.py",
+        templates_dir / "web.py": project_root / "adapters" / "web.py",
     }
 
     # конфигурация

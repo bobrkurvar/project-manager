@@ -1,3 +1,4 @@
 from .config import load_config
+from .logger import setup_logging
 
-con = load_config()
+conf = load_config()
